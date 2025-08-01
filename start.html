@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>  page title </title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <style>
+        table td,th{
+            border: 1px solid blueviolet;
+            border-collapse: collapse;
+        }
+        th,td{
+            padding: 15px;
+        }
+        th,td{
+            text-align: center;
+        }
+        .aser{
+            background-color: brown;
+        }
+        .resa{
+            background-color: aqua;
+        }
+        #myHeader{
+            background-color: beige;
+            color: #000000;
+            padding: 40px;
+            text-align: center;
+        }
+    </style>
+
+    <body style="background-color: rgb(102, 255, 0);">
+
+        <h1 style="text-align: center;">heading 1</h1>
+        <h2>heading 2</h2>
+
+        <h3>heading 3</h3>
+        <h4>heading 4</h4>
+        <h5>heading 5</h5>
+        <h6>heading 6</h6>
+
+        <p style="color: rgb(255, 60, 0);"> my first paragraph</p><br>
+        <p style="font-size: 12pt;">my second paragrapgh.</p>
+        <p style="background-image: url(2.jpg);">this is one of the text i have ever lerned</p>
+        <a href="https://www.linkedin.com" target="_parent">open linkedin </a><br>
+
+        <img src="2.jpg" width="500" height="500">
+
+        <p><b>hello world!!</b> </p>
+        <p><strong>hello world!!</strong></p>
+        <p><mark>important</mark></p>
+        <p><sub>2</sub><sup>4</sup></p>
+        <!--this is a comment how to keep-->
+        
+        <a href="https://www.youtube.com" target="_blank">
+            <img src="2.jpg" width="400" height="400">
+        
+        </a>
+        <table style="width: 100%;">
+            <tr>
+                <th>S.No</th>
+                <th>Name</th>
+                <th>id</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>dinesh</td>
+                <td>518</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>ali</td>
+                <td>020</td>
+            </tr>
+        </table>
+        <!--ordered lists-->
+        <h1>EDUCATION</h1>
+        <OL style="list-style-type: upper-alpha;">
+            <li>kennedy</li>
+            <li>sarada</li>
+            <li>kl university</li>
+        </OL>
+
+        <!--unordered lists-->
+        <h2>marks</h2>
+        <ul style="list-style-type: square;">
+            <li>10-th :- 85 </li>
+            <li>inter :-94</li>
+            <li>btech :- 9.7</li> 
+        </ul>
+
+        <p class="aser">this is a paragraph.</p>
+        <p class="aser">this ia another paragraph.</p>
+        <p class="resa">this is also a paragraph.</p>
+
+        <h2>this is id attribute</h2>
+        <p>use css to style an element with the id "myHeader"</p>
+        <h1 id="myHeader">my header</h1>
+
+         <!--iframe-->
+         <iframe src="start.html" height="200" width="100%"></iframe>
+         <p><a href="https://www.youtube.com" target="iframe_a">youtube</a></p>
+
+         <!--forms-->
+         <form>
+            <input type="text" name="fname">
+            <input type="radio" name="gender" value="male" checked>male
+            <input type="radio" name="gender" value="female">female
+            <input type="radio" name="gender" value="other">other
+            <br>
+            <input type="submit" value="submit">
+            <input type="checkbox">
+            <select><input type="time" value="number">
+         </form>
+    </body>
+</html>

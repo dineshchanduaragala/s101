@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+</head>
+<body bgcolor="orange">
+    <center>
+        <header>
+            <h1>TechVerse 2025</h1>
+        </header>
+    </center>
+
+    <form>
+        Full Name: <input type="text" name="name" required><br><br>
+
+        Email Address: <input type="email" name="email" required><br><br>
+
+        Phone Number: <input type="number" name="number" required><br><br>
+
+        Gender:<br>
+        &emsp;&emsp;<input type="radio" name="gender" value="Male"> Male<br>
+        &emsp;&emsp;<input type="radio" name="gender" value="Female"> Female<br>
+        &emsp;&emsp;<input type="radio" name="gender" value="Others"> Others<br><br>
+
+        Age: <input type="number" name="age" min="17" max="24" required>
+        <small>(Age must be between 17 to 24)</small><br><br>
+
+        City: <input type="text" name="city" required><br><br>
+
+        College Name: <input type="text" name="college" required><br><br>
+
+        Event Type:
+        <select name="event_type" required>
+            <option value="ESO">ESO</option>
+            <option value="TCH">TCH</option>
+            <option value="IIE">IIE</option>
+            <option value="HWB">HWB</option>
+            <option value="LCH">LCH</option>
+        </select><br><br>
+
+        Session:
+        <select name="session" required>
+            <option value="Session 1">Session 1</option>
+            <option value="Session 2">Session 2</option>
+            <option value="Session 3">Session 3</option>
+        </select><br><br>
+
+        Registration Type:
+        <select name="registration_type" required>
+            <option value="Attendee">Attendee</option>
+            <option value="Speaker">Speaker</option>
+            <option value="Volunteer">Volunteer</option>
+        </select><br><br>
+
+        Fee Payment Method:
+        <select name="payment_method" required>
+            <option value="UPI">UPI</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Debit Card">Debit Card</option>
+            <option value="Cash">Cash</option>
+        </select><br><br>
+
+        <input type="checkbox" name="terms" required>
+        I agree to the Terms and Conditions<br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

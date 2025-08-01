@@ -1,0 +1,21 @@
+h1{
+    background-color: orangered;
+    color: white;
+    font-size: 22px;
+    text-align: center;
+}
+
+p{
+    background-color: white;
+    color: violet;
+    font-size: 22px;
+    text-align: center;
+
+}
+
+h2{
+    background-color: green;
+    font-size: 22px;
+    color: white;
+    text-align: center;
+}
